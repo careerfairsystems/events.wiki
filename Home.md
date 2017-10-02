@@ -10,3 +10,4 @@ If you miss some bit of information, create a issue about it!
 
 * [Deployment](Deployment)
 * [Node Version](https://github.com/careerfairsystems/recruitment/wiki/Node-Version)
+* [Flow Charts](https://github.com/careerfairsystems/events/wiki/Flow-chart-for-reservations)
